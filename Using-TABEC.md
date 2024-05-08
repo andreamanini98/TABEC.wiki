@@ -76,7 +76,12 @@ The meaning of the options used in this command is the following:
 * ```-lns /path/to/tck-liveness/dir``` path to the directory containing the tck-liveness executable (in tChecker this corresponds to the ```bin``` folder). If omitted, the path specified during the build of TABEC is used.
 * ```-atc``` the checker automatically runs after the random test generation has finished.
 * ```-bds``` used to print all the parameter intervals found when executing tests.
-* ```-all``` the computation is not terminated when the first parameter’s value leading to a Büchi acceptance condition is found, but it continues to check all the other possible parameter’s values,
+* ```-all``` the computation is not terminated when the first parameter’s value leading to a Büchi acceptance condition is found, but it continues to check all the other possible parameter’s values.
+
+Notice that to manually generate tiles, you have to supply a command having ```-nbt``` argument equal to 0, like the following example:
+```
+$ ./tester -tst 1 -sup 5 -nbt 0 -bds -atc
+```
 
 ***
 
