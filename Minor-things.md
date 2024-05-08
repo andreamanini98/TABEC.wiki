@@ -9,3 +9,9 @@ Other little things one may be aware of:
   $ export LC_NUMERIC="en_US.UTF-8"
 ```
 This will temporarily change the rules governing nonmonetary numeric formatting during the current shell session.
+
+***
+
+<a href="https://github.com/andreamanini98/TABEC/wiki/Summary-on-outputs">
+    <button>Prev</button>
+</a>
