@@ -11,7 +11,7 @@ In the following, please stick to the execution options as shown in this wiki, s
 
 # Using the converter
 The converter can be called using the following command:
-```
+```bash
 $ ./converter -src /path/to/input/dir -dst /path/to/output/dir -nrt -jsn
 ```
 The meaning of the options used in this command is the following:
