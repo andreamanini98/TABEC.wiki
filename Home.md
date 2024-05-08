@@ -12,3 +12,10 @@ If you are using this tool on Windows, please consider launching it from a Unix-
 - [How to install TABEC](How-to-install-TABEC)
 - [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
 - [Using TABEC](Using-TABEC)
+
+
+***
+
+<a href="https://github.com/andreamanini98/TABEC/wiki/How-to-install-TABEC">
+    <button>Next</button>
+</a>
