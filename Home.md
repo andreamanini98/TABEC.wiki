@@ -11,4 +11,4 @@ If you are using this tool on Windows, please consider launching it from a Unix-
 
 - [How to install TABEC](How-to-install-TABEC)
 - [Using TABEC](Using-TABEC)
-- [Building tiles and tiled TAs](Building tiles and tiled TAs)
+- [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
