@@ -1,6 +1,0 @@
-- [Home](Home.md)
-- [Getting Started](Getting-Started.md)
-- [Configuration](Configuration.md)
-- [Usage](Usage.md)
-- [FAQ](FAQ.md)
-- [Contact Us](Contact-Us.md)
