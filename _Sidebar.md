@@ -8,3 +8,4 @@
     - [The grapher](Using-TABEC#The-grapher)
     - [The checker](Using-TABEC#The-checker)
     - [The tester](Using-TABEC#The-tester)
+- [Summary on outputs](Summary-on-outputs)
