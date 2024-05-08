@@ -12,8 +12,6 @@ In the following, please stick to the execution options as shown in this wiki, s
 - [The checker](#The-checker)
 - [The tester](#The-tester)
 
-***
-
 # The converter
 This tool converts TAs descriptions from UPPAAL's syntax to tChecker's syntax.<br>
 The converter can be called using the following command:
@@ -28,8 +26,6 @@ The meaning of the options used in this command is the following:
 
 When launched, all ```.xml``` files in the chosen source directory will be converted in ```.tck``` files in the chosen output directory.<br>
 If the options ```-src /path/to/input/dir``` and ```-dst /path/to/output/dir``` are not given, the source ```.xml``` files must be inserted in the ```inputFiles``` folder, while relatives outputs will be found in the ```outputFiles``` folder.
-
-***
 
 # The grapher
 
@@ -53,10 +49,6 @@ The meaning of the options used in this command is the following:
 
 This latter execution modality is particularly useful when no ```.xml``` file is provided. A typical scenario in which this happens is when TAs are randomly generated.
 
-
-***
-
-
 # The checker
 
 Once a TA model is converted in the ```.tck``` format, its emptiness can be checked: this is the responsibility of the checker tool.<br>
@@ -69,8 +61,6 @@ The meaning of the options used in this command is the following:
 * ```-lns /path/to/tck-liveness/dir``` path to the directory in which the tck-liveness executable is contained (in tChecker this corresponds to the ```bin``` folder). If omitted, the path specified during the build of TABEC is used.
 * ```-cls``` clears directories used to store computation results while executing the checker.
 * ```-all``` the computation is not terminated when the first parameter’s value leading to a Büchi acceptance condition is found, but it continues to check all the other possible parameter’s values.
-
-***
 
 # The tester
 
