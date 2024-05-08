@@ -40,6 +40,16 @@ Finally, the interval forced by the tile must be specified in the Project -> Dec
 
 Once these steps have been correctly performed, you can now save the tile as an ```.xml``` file to be used by TABEC.
 
+# Additional nrtTA design conventions
+
+When designing TAs in UPPAAL, the following conventions must be respected:
+* Clock declarations are written like: ```clock x, y, z;```.
+* Guards are written like: ```x < 2 && y > 1```.
+* Resets are written like: ```x = 0```.
+* Invariants (not useful in TABEC) are written like: ```x < 2 && y == 1```.
+
+Remember to keep blank spaces between clocks and other symbols if you then want to perform nrt condition detection.
+
 ***
 
 <a href="https://github.com/andreamanini98/TABEC/wiki/How-to-install-TABEC">
