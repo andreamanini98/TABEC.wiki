@@ -2,6 +2,7 @@
     - [Table of Contents](Home#Table-of-Contents)
 - [How to install TABEC](How-to-install-TABEC)
 - [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
+    - [Saving and using tiles](Saving-and-using-tiles)
     - [Additional nrtTA design conventions](Building-tiles-and-tiled-TAs#Additional-nrtTA-design-conventions)
 - [Using TABEC](Using-TABEC)
     - [The converter](Using-TABEC#The-converter)
