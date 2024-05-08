@@ -6,3 +6,4 @@
 - [Using TABEC](Using-TABEC)
     - [The converter](Using-TABEC#The-converter)
     - [The grapher](Using-TABEC#The-grapher)
+    - [The checker](Using-TABEC#The-checker)
