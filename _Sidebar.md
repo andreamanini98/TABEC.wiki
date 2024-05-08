@@ -1,5 +1,5 @@
 - [Home](Home)
-    - [Table of Contents](Table-of-Contents)
+    - [Table of Contents](Home#Table-of-Contents)
 - [How to install TABEC](How-to-install-TABEC)
 - [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
 - [Using TABEC](Using-TABEC)
