@@ -31,7 +31,7 @@ If the options ```-src /path/to/input/dir``` and ```-dst /path/to/output/dir``` 
 
 This tool takes an ```.xml``` representation of a TA as input (typically obtained from Uppaal) and generates a ```.dot``` file as output which, thanks to the open-source graph visualization software [Graphviz](https://graphviz.org), is converted into a more understandable ```.pdf``` representation.
 
-It is possible to run the grapher tool with two different behaviors. The first one is obtained using the following shell command:
+It is possible to run the grapher tool with two different behaviors. The first one is obtained using the following command:
 ```
 $ ./grapher -src /path/to/input/dir
 ```
