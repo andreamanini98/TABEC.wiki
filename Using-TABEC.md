@@ -1,2 +1,21 @@
-This section provides a small guide on how to use the four tools currently available in TABEC.
+This section provides a small guide on how to use the four tools currently available in TABEC.<br>
+To use them, first navigate in the ```executables``` folder in your actual TABEC installation path.<br>
+Next, you can run an executable by using the relative ```./runnable_name``` Unix command (here you can also specify additional command line options).<br>
+It is worth to notice that in every TABEC’s tool, command line options can be specified in any order. The only restriction is that options’ arguments need to be specified right after the relative option (e.g., when specifying the input directory path). Command-line options can also be omitted.
+
+## Using the converter
+The converter can be called using the following command:
+```
+$ ./converter -src /path/to/input/dir -dst /path/to/output/dir -nrt -jsn
+```
+The meaning of the options used in this command is the following:
+* ```-src /path/to/input/dir``` specifies the input directory from which to take ```.xml``` files. If omitted, the default input directory embedded in TABEC is used.
+* ```-dst /path/to/output/dir``` specifies the output directory where ```.tck``` files are written. If omitted, the default output directory embedded in TABEC is used.
+* ```-nrt``` translates only TAs satisfying the nrt property.
+* ```-jsn``` prints the JSON intermediate representation of the given TAs on screen.
+
+When launched, all .xml files in the chosen source directory will be converted in .tck files in the chosen output directory.
+
+Please stick to these executions options, in the current version no side-checks are performed to see if wrong command line arguments are given.<br>
+Please note that the converter will work only with ```.xml``` files.
 
