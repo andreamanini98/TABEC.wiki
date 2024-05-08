@@ -3,7 +3,7 @@ To use them, first navigate in the ```executables``` folder in your actual TABEC
 Next, you can run an executable by using the relative ```./runnable_name``` Unix command (here you can also specify additional command line options).<br>
 It is worth to notice that in every TABEC’s tool, command line options can be specified in any order. The only restriction is that options’ arguments need to be specified right after the relative option (e.g., when specifying the input directory path). Command-line options can also be omitted.
 
-## Using the converter
+# Using the converter
 The converter can be called using the following command:
 ```
 $ ./converter -src /path/to/input/dir -dst /path/to/output/dir -nrt -jsn
