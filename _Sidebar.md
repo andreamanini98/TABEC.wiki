@@ -4,4 +4,5 @@
 - [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
     - [Additional nrtTA design conventions](Building-tiles-and-tiled-TAs#Additional-nrtTA-design-conventions)
 - [Using TABEC](Using-TABEC)
-    - [Using the converter](Using-TABEC#Using-the-converter)
+    - [The converter](Using-TABEC#The-converter)
+    - [The grapher](Using-TABEC#The-grapher)
