@@ -40,6 +40,19 @@ Finally, the interval forced by the tile must be specified in the Project -> Dec
 
 Once these steps have been correctly performed, you can now save the tile as an ```.xml``` file to be used by TABEC.
 
+# Saving and using tiles
+
+TABEC has a particular folder structure to automatically retrieve tiles to be used.<br>
+In the current version, only three types of tiles are supported (see the cited work in [Home](https://github.com/andreamanini98/TABEC/wiki) for more information).<br>
+The following is a tree-like representation of the tiles folder structure used in TABEC.
+```
+inputTiles
+├── accTiles
+├── binTiles
+└── triTiles
+```
+Respectively, ```accTiles``` must contain only accepting tiles, ```binTiles``` must contain only binary tiles, and ```triTiles``` must contain only ternary tiles.
+
 # Additional nrtTA design conventions
 
 When designing TAs in UPPAAL, the following conventions must be respected:
