@@ -78,3 +78,14 @@ The meaning of the options used in this command is the following:
 * ```-bds``` used to print all the parameter intervals found when executing tests.
 * ```-all``` the computation is not terminated when the first parameter’s value leading to a Büchi acceptance condition is found, but it continues to check all the other possible parameter’s values,
 
+***
+
+<a href="https://github.com/andreamanini98/TABEC/wiki/Building-tiles-and-tiled-TAs">
+    <button>Prev</button>
+</a>
+&nbsp;
+&nbsp;
+<a href="https://github.com/andreamanini98/TABEC/wiki/Summary-on-outputs">
+    <button>Next</button>
+</a>
+
