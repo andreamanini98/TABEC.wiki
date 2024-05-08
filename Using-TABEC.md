@@ -70,7 +70,7 @@ It can be called using the following command:
 $ ./tester -tst t -sup s -nbt n -lns /path/to/tck-liveness/dir -atc -bds -all
 ```
 The meaning of the options used in this command is the following:
-* ```-tst t``` specifies to generate a string in the strict version of Tl0 by performing a total number of productions equal to ```t```.
+* ```-tst t``` specifies to generate a string in strict Tl0 by performing a total number of productions equal to ```t```.
 * ```-sup s``` specifies the max number ```s``` of locations a randomly-generated tile will have.
 * ```-nbt n``` specifies the number ```n``` of tests randomly generated and executed by the tester. If the given value of ```n``` is equal to 0, an interactive prompt allows the manual insertion of a Tl0 string.
 * ```-lns /path/to/tck-liveness/dir``` path to the directory containing the tck-liveness executable (in tChecker this corresponds to the ```bin``` folder). If omitted, the path specified during the build of TABEC is used.
