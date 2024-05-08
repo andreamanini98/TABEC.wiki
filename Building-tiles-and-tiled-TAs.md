@@ -1,6 +1,6 @@
 TABEC relies on the concepts of tiles and tiled TAs in order to randomly generate and test TAs.<br>
 This section provides insights on how to create tiles used by TABEC.<br>
-Please note that what follows in this section is also valid when building traditional TAs as well.<br>
+Please note that what follows in this section is also valid when building traditional TAs.<br>
 Before proceeding, please install UPPAAL from its [website](https://uppaal.org).
 
 The following is an example of a valid tile accepted by TABEC.<br>
