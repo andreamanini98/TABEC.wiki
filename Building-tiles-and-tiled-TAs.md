@@ -1,8 +1,41 @@
-TABEC heavily relies on the concept of tiles and tiled TAs in order to randomly generate and test TAs.<br>
-This section provides insights on how to build tiles used by TABEC.<br>
-Please note that the concepts shown in this section are also valid when building traditional TAs as well.<br>
-Before proceeding, please install the UPPAAL tool from its [website](https://uppaal.org).
+TABEC relies on the concepts of tiles and tiled TAs in order to randomly generate and test TAs.<br>
+This section provides insights on how to create tiles used by TABEC.<br>
+Please note that what follows in this section is also valid when building traditional TAs as well.<br>
+Before proceeding, please install UPPAAL from its [website](https://uppaal.org).
 
+The following is an example of a valid tile accepted by TABEC.<br>
+An accepting location is denoted by a different color, manually assigned to it (any color different than the default one will work).<br>
+An initial location is denoted by a double circle.
 <p align="center">
-<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/1%20-%20tile.png" alt="tile" width="800" />
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/1%20-%20tile.png" alt="tile" width="700"/>
 </p>
+
+First of all, start by creating the structure of the tile by placing locations and connecting them with transitions.<br>
+Next, input and output locations must be specified. This can be done by editing the needed locations, as shown in the next image.
+<p align="center">
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/2%20-%20initialloc_loc.png" alt="tile" width="400" />
+</p>
+
+In order to specify clock preconditions, the "Comments" section of the input location must also be edited adding the necessary clock preconditions.
+<p align="center">
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/3%20-%20initialloc_comments.png" alt="tile" width="400" />
+</p>
+
+Guards and resets must also be specified for each transition as needed.
+The keyword ```param``` is used to specify the presence of a parameter in a guard.
+<p align="center">
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/4%20-%20transition_example.png" alt="tile" width="400" />
+</p>
+
+You also need to define the clocks' names that will be used in the tile.<br>
+This can be done by adding their names in the Project -> Template -> Declarations section.
+<p align="center">
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/5%20-%20clocks.png" alt="tile" width="700" />
+</p>
+
+Finally, the interval forced by the tile must be specified in the Project -> Declarations section.
+<p align="center">
+<img src="https://github.com/andreamanini98/TABEC/blob/38b5213ce8bafa30bef75d19175a46676a794428/readmeStuff/6%20-%20bounds.png" alt="tile" width="700" />
+</p>
+
+Once these steps have been correctly performed, you can now save the tile as an ```.xml``` file to be used by TABEC.
