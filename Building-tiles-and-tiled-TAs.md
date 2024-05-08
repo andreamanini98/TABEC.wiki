@@ -51,7 +51,10 @@ inputTiles
 ├── binTiles
 └── triTiles
 ```
-Respectively, ```accTiles``` must contain only accepting tiles, ```binTiles``` must contain only binary tiles, and ```triTiles``` must contain only ternary tiles.
+Respectively:
+* ```accTiles``` must contain only accepting tiles.
+* ```binTiles``` must contain only binary tiles.
+* ```triTiles``` must contain only ternary tiles.
 
 # Additional nrtTA design conventions
 
