@@ -1,5 +1,5 @@
 To install TABEC, you first have to clone the entire repository in one folder in your PC. Next, to get the executables, navigate inside the aforementioned folder and perform the following commands from your favorite terminal:
-```
+```bash
   $ mkdir build
   $ cd build
   $ cmake -DTCHECKER_BIN_PATH="/path/to/tChecker/bin" ..
