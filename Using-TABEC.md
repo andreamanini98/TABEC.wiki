@@ -6,6 +6,9 @@ It is worth to notice that in every TABEC’s tool, command line options can be 
 
 In the following, please stick to the execution options as shown in this wiki, since in the current version no side-checks are performed to see if wrong command line arguments are given.<br>
 
+# Index
+- [Using the converter](#using-the-converter)
+
 # Using the converter
 The converter can be called using the following command:
 ```
