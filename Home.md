@@ -1,6 +1,6 @@
 :star: Welcome to the TABEC wiki!
 
-TABEC aims at providing a way of checking the emptiness of Timed Automata (TAs), in particular parametric, non-resetting test TAs with two clocks and one parameter (this is done by relying on tChecker, see [here](https://github.com/ticktac-project/tchecker) for more information). TABEC can also be used as a conversion tool from UPPAAL's syntax to tChecker's syntax. Due to the limited scope of our usage, TABEC can convert only a limited set of the possible TAs one can create in UPPAAL.
+TABEC aims at providing a way of checking the emptiness of Timed Automata (TAs), in particular parametric, non-resetting test (nrt) TAs with two clocks and one parameter (this is done by relying on tChecker, see [here](https://github.com/ticktac-project/tchecker) for more information). TABEC can also be used as a conversion tool from UPPAAL's syntax to tChecker's syntax. Due to the limited scope of our usage, TABEC can convert only a limited set of the possible TAs one can create in UPPAAL.
 
 **:heavy_exclamation_mark: WARNING :heavy_exclamation_mark:**<br>
 TABEC has been developed and tested under a Unix environment (on MacOS and Linux only).<br>
