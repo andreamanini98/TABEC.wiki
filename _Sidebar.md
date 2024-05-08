@@ -9,3 +9,4 @@
     - [The checker](Using-TABEC#The-checker)
     - [The tester](Using-TABEC#The-tester)
 - [Summary on outputs](Summary-on-outputs)
+- [Minor things](Minor-things)
