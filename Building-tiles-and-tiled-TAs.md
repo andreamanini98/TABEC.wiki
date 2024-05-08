@@ -39,3 +39,14 @@ Finally, the interval forced by the tile must be specified in the Project -> Dec
 </p>
 
 Once these steps have been correctly performed, you can now save the tile as an ```.xml``` file to be used by TABEC.
+
+***
+
+<a href="https://github.com/andreamanini98/TABEC/wiki/How-to-install-TABEC">
+    <button>Prev</button>
+</a>
+&nbsp;
+&nbsp;
+<a href="https://github.com/andreamanini98/TABEC/wiki/Using-TABEC">
+    <button>Next</button>
+</a>
