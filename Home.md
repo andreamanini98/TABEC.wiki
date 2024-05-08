@@ -4,4 +4,4 @@ TABEC aims at providing a way of checking the emptiness of Timed Automata (TAs),
 
 ### Table of Contents
 
-- [How to install](How to install)
+- [How to install](How-to-install)
