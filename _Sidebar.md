@@ -3,4 +3,4 @@
 - [How to install TABEC](How-to-install-TABEC)
 - [Building tiles and tiled TAs](Building-tiles-and-tiled-TAs)
 - [Using TABEC](Using-TABEC)
-    - [The converter](Using-TABEC#The-converter)
+    - [Using the converter](Using-TABEC#Using-the-converter)
