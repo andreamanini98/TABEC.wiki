@@ -27,3 +27,14 @@ The content of each sub-directory is:
 * ```outputFiles``` contains the ```.tck``` representation of the original TAs.
 * ```outputFilesForChecking``` contains some ```.tck``` files used by the tool in order to check the emptiness by varying TAs' parameter.
 * ```outputPDFs``` contains the ```.pdf``` representation of the original TAs.
+
+***
+
+<a href="https://github.com/andreamanini98/TABEC/wiki/Using-TABEC">
+    <button>Prev</button>
+</a>
+&nbsp;
+&nbsp;
+<a href="https://github.com/andreamanini98/TABEC/wiki/Minor-things">
+    <button>Next</button>
+</a>
