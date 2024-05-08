@@ -1,1 +1,1 @@
-footer
+Andrea Manini, Politecnico di Milano, 2024
