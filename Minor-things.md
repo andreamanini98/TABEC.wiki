@@ -4,7 +4,7 @@ Other little things one may be aware of:
 * Since the program uses colors in the cli, if you want to see them, please use a compatible terminal.
 * Testing has been done on MacOS Sonoma 14.0 and 14.1 only. Should work also on other Unix-based OSs.
 * If on Unix systems the tool doesn't work, try launching it from a zsh shell (instead of a bash or other default shells).
-* If you see as output something like ```printf: xxx: invalid number```, where xxx is be a floating point number, please perform the following command in order to avoid such a warning:
+* If you see as output something like ```printf: xxx: invalid number```, where xxx is a floating point number, please perform the following command in order to avoid such a warning:
 ```bash
   $ export LC_NUMERIC="en_US.UTF-8"
 ```
